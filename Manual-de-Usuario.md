@@ -36,4 +36,4 @@ La imagen final se encontrará en el directorio ```./modules/cycleGAN/samples```
 | Cerrar Aplicación                   | Presionar Botón             | Cerrar ventana                                                                        | Botón para cerrar ventana                                                |
 
 # Diagrama de flujo de Cymon
-![Flujo](/media-docs/flujo.png)
+![Flujo](./media-docs/flujo.png)
