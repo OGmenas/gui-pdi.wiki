@@ -2,7 +2,7 @@ Manual de instalación
 
 # Prerrequisitos
 
-Cymon fue diseñado para ser utilizado en equipos de escritorio que tanto de alto rendimiento como de bajo rendimiento pero aun así se a de tener en consideración los requerimientos mínimos de uso los cuales son:
+Cymon fue diseñado para ser utilizado en equipos de escritorio que tanto de alto rendimiento pero aun así se a de tener en consideración los requerimientos mínimos de uso los cuales son:
 
 - Cpu: i3 8250U 
 - Gpu: Nvidia Mx130 
@@ -11,7 +11,7 @@ Cymon fue diseñado para ser utilizado en equipos de escritorio que tanto de alt
 A nivel de Software se requiere tener Python 3.7 o superior para realizar esta tarea ver la documentaciónoficial de [python](https://www.python.org/) . Además se recomienda utilizar el ambiente de conda para no tener conflicto con las dependencias de instalación para realizar con exito esta tarea ver la documentacion de [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) 
 
 ## Observaciónes: 
-- El modelo de gpu es solo en caso que se desee utilizar Cymon con gpu. 
+- El modelo entrenado acutal de Cymon solo funciona con gpu
 - Cymon ha sido diseñado para ser utilizado con gpu de nvidia por lo cual cualquier tarjeta que sea equivalente a Nvidia Mx130 de otra marca no son compatibles.
 
 
