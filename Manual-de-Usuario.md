@@ -38,4 +38,4 @@ La imagen final se encontrará en el directorio ```./modules/cycleGAN/samples```
 # Diagrama de flujo de Cymon
 
 
-![image info](./media-docs/flujo.png)
+![image info](./media-docs/flujo.png?raw=true)
