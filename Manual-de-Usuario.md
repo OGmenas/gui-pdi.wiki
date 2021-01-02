@@ -24,7 +24,7 @@ La imagen final se encontrará en el directorio ```./modules/cycleGAN/samples```
 
 # Posibles acciones de interacción en la vista principal
 
-![Vista Principal](./media-docs/vistaprincipal.jpg "Flujo de Cymon")
+![Vista Principal](/media-docs/vp.jpg "Flujo de Cymon")
 
 |                Evento               | Interacción                 | Acción Resultante al Evento                                                           | Objeto Afectado                                                          |
 |:-----------------------------------:|-----------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
@@ -36,4 +36,4 @@ La imagen final se encontrará en el directorio ```./modules/cycleGAN/samples```
 | Cerrar Aplicación                   | Presionar Botón             | Cerrar ventana                                                                        | Botón para cerrar ventana                                                |
 
 # Diagrama de flujo de Cymon
-![Diagrama de Flujo](./media-docs/flujo.png "Flujo de Cymon")
+![Diagrama de Flujo](/media-docs/flujo.png "Flujo de Cymon")
