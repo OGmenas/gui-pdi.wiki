@@ -23,9 +23,11 @@ La imagen final se encontrará en el directorio ```./modules/cycleGAN/samples```
 
 
 # Posibles acciones de interacción en la vista principal
-<div style="text-align:center" class="something" markdown="1">
-![Vista Principal](https://github.com/OGmenas/gui-pdi/blob/master/media-docs/vp.png)
-</div>
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/OGmenas/gui-pdi/blob/master/media-docs/vp.png">
+</p>
+
 |                Evento               | Interacción                 | Acción Resultante al Evento                                                           | Objeto Afectado                                                          |
 |:-----------------------------------:|-----------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
 | Cargar Imagen                       | Presionar Botón             | Abrir explorador de archivo                                                           | Botón Abrir Imagen                                                       |
@@ -37,5 +39,4 @@ La imagen final se encontrará en el directorio ```./modules/cycleGAN/samples```
 
 # Diagrama de flujo de Cymon
 
-
-![image info](https://github.com/OGmenas/gui-pdi/blob/master/media-docs/flujo.png)
+![Diagrama de flujo](https://github.com/OGmenas/gui-pdi/blob/master/media-docs/flujo.png)
