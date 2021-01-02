@@ -23,9 +23,9 @@ La imagen final se encontrará en el directorio ```./modules/cycleGAN/samples```
 
 
 # Posibles acciones de interacción en la vista principal
-
+<div style="text-align:center" class="something" markdown="1">
 ![Vista Principal](https://github.com/OGmenas/gui-pdi/blob/master/media-docs/vp.png)
-
+</div>
 |                Evento               | Interacción                 | Acción Resultante al Evento                                                           | Objeto Afectado                                                          |
 |:-----------------------------------:|-----------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
 | Cargar Imagen                       | Presionar Botón             | Abrir explorador de archivo                                                           | Botón Abrir Imagen                                                       |
