@@ -1,1 +1,1 @@
-Welcome to the gui-pdi wiki!
+[page] https://github.com/OGmenas/gui-pdi/wiki/Manual-de-Usuario
