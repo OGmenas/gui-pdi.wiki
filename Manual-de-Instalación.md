@@ -1,6 +1,6 @@
 Manual de instalación
 
-# Prerrequisitos
+# Pre-requisitos
 
 Cymon fue diseñado para ser utilizado en equipos de escritorio que tanto de alto rendimiento pero aun así se a de tener en consideración los requerimientos mínimos de uso los cuales son:
 
